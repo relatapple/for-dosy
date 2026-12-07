@@ -43,8 +43,8 @@
     .hint { font: 13px Arial, sans-serif; color: #b66a8a; }
     .letter { display: none; text-align: left; margin-top: 26px; animation: appear .7s ease both; }
     .letter.show { display: block; }
-    .letter h2 { text-align: center; color: var(--deep); font-size: 2rem; font-weight: 500; }
-    .letter p { font-size: 1.12rem; line-height: 1.9; }
+    .letter h2 { text-align: center; color: var(--deep); font-size: clamp(1.65rem, 5vw, 2rem); font-weight: 500; margin: 30px 0 16px; }
+    .letter p { font-size: clamp(1.18rem, 3.8vw, 1.32rem); line-height: 2.05; }
     .signature { text-align: right; color: var(--deep); font-style: italic; font-size: 1.3rem; }
     .surprise {
       margin: 20px auto 0; padding: 14px 24px; border: 0; border-radius: 999px;
@@ -85,10 +85,21 @@
       <article class="letter" id="letter">
         <h2>To my Cutie Pie &lt;3</h2>
         <p>My dearest Dosy,</p>
-        <p>I just wanted to remind you how special you are to me. You make ordinary moments feel magical, and even the smallest things become brighter when I get to share them with you.</p>
-        <p><strong>You're my favourite person in the entire universe.</strong> I hope you never forget how loved, appreciated, and precious you are. If I could choose again, I'd still choose you — every single time.</p>
-        <p>Thank you for being you. Keep smiling, my pretty girl. You deserve all the happiness in the world.</p>
-        <p class="signature">Forever sending you hugs & kisses,<br>your favourite person ♡</p>
+        <p>I wish I could put all the love I have for you into words, but somehow even a thousand pages wouldn't be enough. So I made this little place on the internet just for you — a tiny reminder that somewhere in this big world, there's someone who feels incredibly lucky to have you.</p>
+        <p><strong>You're my favourite person in the entire universe.</strong> You make my days brighter without even trying. Your smile, your laugh, your little habits, and all the things that make you <em>you</em> are some of my favourite things in the world.</p>
+        <p>Whenever you have a difficult day, I hope you remember this: you don't have to be perfect, you don't have to pretend to be happy, and you never have to face everything alone. I'll always want to listen, cheer you on, and remind you how amazing you are.</p>
+
+        <h2>Little things I adore about you 🌷</h2>
+        <p>♡ The way you make me smile just by being there.</p>
+        <p>♡ Your laugh — I hope I get to hear it a million more times.</p>
+        <p>♡ The little things you do that you probably don't even notice.</p>
+        <p>♡ The way you make an ordinary day feel special.</p>
+
+        <h2>A tiny promise 💗</h2>
+        <p>I can't promise that every day will be perfect, but I can promise to keep caring, keep trying, and keep choosing you. I want to celebrate your happy moments, support you through the hard ones, and make lots of beautiful memories together.</p>
+
+        <p>So whenever you see this page, imagine me giving you the biggest, warmest hug. Take a breath, smile a little, and remember that you are precious to me — today, tomorrow, and every day after that.</p>
+        <p class="signature">All my love, hugs & kisses,<br>your favourite person ♡</p>
         <button class="surprise" id="surpriseButton">One more little surprise ✨</button>
         <div class="hidden-message" id="hiddenMessage">If I could put the whole universe in a hug, I'd give it to you. I love you, Dosy. 💗🌷</div>
       </article>
