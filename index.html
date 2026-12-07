@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe4ef">
+  <title>For Dosy ♡</title>
+  <style>
+    :root {
+      --pink: #ff8fb8;
+      --deep: #d94f87;
+      --cream: #fff9fc;
+      --ink: #75445a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; overflow-x: hidden;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: radial-gradient(circle at 15% 15%, #fff 0 2px, transparent 3px),
+                  linear-gradient(145deg, #fff7fb, #ffe2ed 52%, #fff0f6);
+      background-size: 34px 34px, auto;
+    }
+    .sparkle { position: fixed; pointer-events: none; opacity: .55; z-index: 0; }
+    .wrap { position: relative; z-index: 1; width: min(92%, 760px); margin: auto; padding: 48px 0 60px; text-align: center; }
+    .eyebrow { color: #c86b91; letter-spacing: .18em; text-transform: uppercase; font: 700 11px Arial, sans-serif; }
+    h1 { color: var(--deep); font-size: clamp(2.7rem, 10vw, 5rem); margin: 12px 0 8px; font-weight: 500; }
+    .subtitle { font-size: 1.15rem; margin: 0 auto 28px; line-height: 1.7; max-width: 520px; }
+    .bow { font-size: 2.4rem; }
+    .card {
+      background: rgba(255,255,255,.78); border: 1px solid #ffd0e1;
+      border-radius: 28px; padding: clamp(22px, 5vw, 42px);
+      box-shadow: 0 18px 55px rgba(198, 91, 135, .13);
+      backdrop-filter: blur(8px);
+    }
+    .envelope-button {
+      border: 0; background: transparent; cursor: pointer; color: inherit;
+      display: block; margin: 10px auto 8px; padding: 10px;
+      transition: transform .25s ease;
+    }
+    .envelope-button:hover { transform: translateY(-5px) rotate(-2deg); }
+    .envelope { font-size: clamp(5rem, 18vw, 8rem); filter: drop-shadow(0 8px 8px #e99ab844); }
+    .hint { font: 13px Arial, sans-serif; color: #b66a8a; }
+    .letter { display: none; text-align: left; margin-top: 26px; animation: appear .7s ease both; }
+    .letter.show { display: block; }
+    .letter h2 { text-align: center; color: var(--deep); font-size: 2rem; font-weight: 500; }
+    .letter p { font-size: 1.12rem; line-height: 1.9; }
+    .signature { text-align: right; color: var(--deep); font-style: italic; font-size: 1.3rem; }
+    .surprise {
+      margin: 20px auto 0; padding: 14px 24px; border: 0; border-radius: 999px;
+      color: white; background: linear-gradient(100deg, #f48ab2, #d95e91);
+      box-shadow: 0 8px 20px #d95e9140; font: 700 14px Arial, sans-serif;
+      cursor: pointer; transition: transform .2s;
+    }
+    .surprise:hover { transform: scale(1.04); }
+    .hidden-message { display: none; margin: 20px auto 0; color: #c34e80; font-size: 1.3rem; line-height: 1.7; }
+    .hidden-message.show { display: block; animation: appear .6s ease both; }
+    .music { margin-top: 22px; }
+    .music button {
+      border: 1px solid #f5b5ce; background: #fff8fb; color: #a94d75;
+      border-radius: 999px; padding: 10px 16px; cursor: pointer; font: 13px Arial, sans-serif;
+    }
+    .tiny { font: 11px Arial, sans-serif; color: #b77b94; margin-top: 10px; }
+    footer { margin-top: 28px; color: #b77b94; font: 12px Arial, sans-serif; }
+    .heart { position: fixed; bottom: -30px; z-index: 0; animation: floatUp linear forwards; pointer-events: none; }
+    @keyframes floatUp { to { transform: translateY(-115vh) rotate(25deg); opacity: 0; } }
+    @keyframes appear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="bow" aria-hidden="true">🎀</div>
+    <div class="eyebrow">a little something made with love</div>
+    <h1>For Dosy ♡</h1>
+    <p class="subtitle">Hi, my cutie pie. I made a tiny corner of the internet just for you.</p>
+
+    <section class="card" aria-label="A letter for Dosy">
+      <div class="eyebrow">open your little surprise</div>
+      <button class="envelope-button" id="openLetter" aria-label="Open the love letter">
+        <span class="envelope" aria-hidden="true">💌</span>
+      </button>
+      <div class="hint" id="hint">Tap the envelope, sweetheart</div>
+
+      <article class="letter" id="letter">
+        <h2>To my Cutie Pie &lt;3</h2>
+        <p>My dearest Dosy,</p>
+        <p>I just wanted to remind you how special you are to me. You make ordinary moments feel magical, and even the smallest things become brighter when I get to share them with you.</p>
+        <p><strong>You're my favourite person in the entire universe.</strong> I hope you never forget how loved, appreciated, and precious you are. If I could choose again, I'd still choose you — every single time.</p>
+        <p>Thank you for being you. Keep smiling, my pretty girl. You deserve all the happiness in the world.</p>
+        <p class="signature">Forever sending you hugs & kisses,<br>your favourite person ♡</p>
+        <button class="surprise" id="surpriseButton">One more little surprise ✨</button>
+        <div class="hidden-message" id="hiddenMessage">If I could put the whole universe in a hug, I'd give it to you. I love you, Dosy. 💗🌷</div>
+      </article>
+      <div class="music">
+        <button id="musicButton">♫ Play our soft music</button>
+        <div class="tiny">Add your own audio file named <b>music.mp3</b> beside this page to enable music.</div>
+        <audio id="song" src="music.mp3" loop preload="none"></audio>
+      </div>
+    </section>
+    <footer>made with a whole lot of love · just for Dosy ♡</footer>
+  </main>
+
+  <script>
+    const openButton = document.getElementById('openLetter');
+    const letter = document.getElementById('letter');
+    const hint = document.getElementById('hint');
+    const surpriseButton = document.getElementById('surpriseButton');
+    const hiddenMessage = document.getElementById('hiddenMessage');
+    const musicButton = document.getElementById('musicButton');
+    const song = document.getElementById('song');
+
+    openButton.addEventListener('click', () => {
+      letter.classList.add('show');
+      hint.textContent = 'A little note, from my heart to yours ♡';
+      openButton.querySelector('.envelope').textContent = '💗';
+      openButton.setAttribute('aria-expanded', 'true');
+    });
+
+    surpriseButton.addEventListener('click', () => {
+      hiddenMessage.classList.toggle('show');
+      surpriseButton.textContent = hiddenMessage.classList.contains('show')
+        ? 'You are so loved 💞' : 'One more little surprise ✨';
+      burstHearts(16);
+    });
+
+    musicButton.addEventListener('click', async () => {
+      if (song.paused) {
+        try {
+          await song.play();
+          musicButton.textContent = 'Ⅱ Pause the music';
+        } catch (error) {
+          musicButton.textContent = 'Add music.mp3 to play ♡';
+        }
+      } else {
+        song.pause();
+        musicButton.textContent = '♫ Play our soft music';
+      }
+    });
+
+    function burstHearts(count = 5) {
+      const symbols = ['♡', '♥', '💗', '💕', '✧'];
+      for (let i = 0; i < count; i++) {
+        const heart = document.createElement('span');
+        heart.className = 'heart';
+        heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.fontSize = (14 + Math.random() * 20) + 'px';
+        heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 10500);
+      }
+    }
+    setInterval(() => burstHearts(1), 1500);
+    burstHearts(8);
+  </script>
+</body>
+</html>
