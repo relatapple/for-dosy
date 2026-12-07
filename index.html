@@ -11,109 +11,187 @@
 :root {
   --pink:#ff8fb8;
   --deep:#d94f87;
-  --cream:#fff9fc;
   --ink:#75445a;
 }
-*{box-sizing:border-box}
-body{
-  margin:0;min-height:100vh;overflow-x:hidden;
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  min-height:100vh;
+  overflow-x:hidden;
   font-family:Georgia,"Times New Roman",serif;
   color:var(--ink);
-  background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),
-  linear-gradient(145deg,#fff7fb,#ffe2ed 52%,#fff0f6);
+  background:
+    radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),
+    linear-gradient(145deg,#fff7fb,#ffe2ed 52%,#fff0f6);
   background-size:34px 34px,auto;
 }
-.wrap{
-  position:relative;z-index:1;width:min(92%,760px);
-  margin:auto;padding:48px 0 60px;text-align:center;
+
+.wrap {
+  position:relative;
+  z-index:1;
+  width:min(92%,760px);
+  margin:auto;
+  padding:48px 0 60px;
+  text-align:center;
 }
-.eyebrow{
-  color:#c86b91;letter-spacing:.18em;text-transform:uppercase;
+
+.eyebrow {
+  color:#c86b91;
+  letter-spacing:.18em;
+  text-transform:uppercase;
   font:700 11px Arial,sans-serif;
 }
-h1{color:var(--deep);font-size:clamp(2.7rem,10vw,5rem);margin:12px 0 8px;font-weight:500}
-.subtitle{font-size:1.15rem;margin:0 auto 28px;line-height:1.7;max-width:520px}
-.bow{font-size:2.4rem}
-.card{
-  background:rgba(255,255,255,.78);border:1px solid #ffd0e1;
-  border-radius:28px;padding:clamp(22px,5vw,42px);
+
+h1 {
+  color:var(--deep);
+  font-size:clamp(2.7rem,10vw,5rem);
+  margin:12px 0 8px;
+  font-weight:500;
+}
+
+.subtitle {
+  font-size:1.15rem;
+  margin:0 auto 28px;
+  line-height:1.7;
+  max-width:520px;
+}
+
+.bow { font-size:2.4rem; }
+
+.card {
+  background:rgba(255,255,255,.78);
+  border:1px solid #ffd0e1;
+  border-radius:28px;
+  padding:clamp(22px,5vw,42px);
   box-shadow:0 18px 55px rgba(198,91,135,.13);
   backdrop-filter:blur(8px);
 }
-.envelope-button{
-  border:0;background:transparent;cursor:pointer;color:inherit;
-  display:block;margin:10px auto 8px;padding:10px;
+
+.envelope-button {
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  color:inherit;
+  display:block;
+  margin:10px auto 8px;
+  padding:10px;
   transition:transform .25s ease;
 }
-.envelope-button:hover{transform:translateY(-5px) rotate(-2deg)}
-.envelope{font-size:clamp(5rem,18vw,8rem);filter:drop-shadow(0 8px 8px #e99ab844)}
-.hint{font:13px Arial,sans-serif;color:#b66a8a}
-.letter{display:none;text-align:left;margin-top:26px;animation:appear .7s ease both}
-.letter.show{display:block}
-.letter h2{text-align:center;color:var(--deep);font-size:clamp(1.65rem,5vw,2rem);font-weight:500;margin:30px 0 16px}
-.letter p{font-size:clamp(1.18rem,3.8vw,1.32rem);line-height:2.05}
-.signature{text-align:right;color:var(--deep);font-style:italic;font-size:1.3rem}
-.surprise{
-  display:block;margin:20px auto 0;padding:14px 24px;
-  border:0;border-radius:999px;color:white;
-  background:linear-gradient(100deg,#f48ab2,#d95e91);
-  box-shadow:0 8px 20px #d95e9140;font:700 14px Arial,sans-serif;
-  cursor:pointer;transition:transform .2s;
-}
-.surprise:hover{transform:scale(1.04)}
-.hidden-message{
-  display:none;margin:20px auto 0;color:#c34e80;
-  font-size:1.3rem;line-height:1.7;text-align:center;
-}
-.hidden-message.show{display:block;animation:appear .6s ease both}
-.music{margin-top:22px;text-align:center}
-.music button{
-  border:1px solid #f5b5ce;background:#fff8fb;color:#a94d75;
-  border-radius:999px;padding:10px 16px;cursor:pointer;font:13px Arial,sans-serif;
-}
-.tiny{font:11px Arial,sans-serif;color:#b77b94;margin-top:10px}
 
-/* MEMORY GALLERY */
-.memories{
-  margin-top:55px;
-  padding:25px 12px;
-  background:rgba(255,244,249,.75);
-  border:1px solid #ffd0e1;
-  border-radius:25px;
+.envelope-button:hover {
+  transform:translateY(-5px) rotate(-2deg);
+}
+
+.envelope {
+  font-size:clamp(5rem,18vw,8rem);
+  filter:drop-shadow(0 8px 8px #e99ab844);
+}
+
+.hint {
+  font:13px Arial,sans-serif;
+  color:#b66a8a;
+}
+
+.letter {
+  display:none;
+  text-align:left;
+  margin-top:26px;
+  animation:appear .7s ease both;
+}
+
+.letter.show { display:block; }
+
+.letter h2 {
+  text-align:center;
+  color:var(--deep);
+  font-size:clamp(1.65rem,5vw,2rem);
+  font-weight:500;
+  margin:30px 0 16px;
+}
+
+.letter p {
+  font-size:clamp(1.18rem,3.8vw,1.32rem);
+  line-height:2.05;
+}
+
+.signature {
+  text-align:right;
+  color:var(--deep);
+  font-style:italic;
+  font-size:1.3rem;
+}
+
+.surprise {
+  display:block;
+  margin:20px auto 0;
+  padding:14px 24px;
+  border:0;
+  border-radius:999px;
+  color:white;
+  background:linear-gradient(100deg,#f48ab2,#d95e91);
+  box-shadow:0 8px 20px #d95e9140;
+  font:700 14px Arial,sans-serif;
+  cursor:pointer;
+}
+
+.hidden-message {
+  display:none;
+  margin:20px auto 0;
+  color:#c34e80;
+  font-size:1.3rem;
+  line-height:1.7;
   text-align:center;
 }
-.memories h2{
+
+.hidden-message.show {
+  display:block;
+  animation:appear .6s ease both;
+}
+
+/* MEMORIES */
+
+.memories {
+  margin-top:45px;
+  padding:22px 10px;
+  background:rgba(255,244,249,.75);
+  border:1px solid #ffd0e1;
+  border-radius:24px;
+  text-align:center;
+}
+
+.memories h2 {
   color:var(--deep);
   font-size:clamp(1.7rem,6vw,2.3rem);
   font-weight:500;
-  margin:5px 0 10px;
 }
-.memory-intro{
+
+.memory-intro {
   color:#a96a83;
-  font-size:1rem;
-  line-height:1.7;
-  margin:0 auto 25px;
+  line-height:1.8;
 }
-.gallery{
+
+.gallery {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:20px 14px;
+  gap:18px 12px;
   align-items:start;
 }
-.polaroid{
+
+.polaroid {
   background:white;
-  padding:9px 9px 17px;
+  padding:9px 9px 16px;
   border-radius:5px;
   box-shadow:0 7px 18px #bd759333;
   transform:rotate(-2deg);
-  transition:transform .3s,box-shadow .3s;
 }
-.polaroid:nth-child(even){transform:rotate(2deg)}
-.polaroid:hover{
-  transform:rotate(0deg) scale(1.04);
-  box-shadow:0 12px 25px #bd759355;
+
+.polaroid:nth-child(even) {
+  transform:rotate(2deg);
 }
-.polaroid img{
+
+.polaroid img {
   width:100%;
   aspect-ratio:1/1;
   object-fit:cover;
@@ -121,37 +199,129 @@ h1{color:var(--deep);font-size:clamp(2.7rem,10vw,5rem);margin:12px 0 8px;font-we
   border-radius:3px;
   background:#ffe4ef;
 }
-.polaroid p{
-  font-size:clamp(.85rem,3vw,1rem);
+
+.polaroid p {
   color:#b9577e;
-  margin:12px 2px 0;
+  font-size:clamp(.85rem,3vw,1rem);
   line-height:1.5;
-  text-align:center;
+  margin:12px 2px 0;
 }
-.memory-note{
+
+.memory-note {
   text-align:center;
   color:#c56b91;
-  font-size:1.05rem;
   margin:27px 0 5px;
 }
-footer{margin-top:28px;color:#b77b94;font:12px Arial,sans-serif}
-.heart{
-  position:fixed;bottom:-30px;z-index:0;
-  animation:floatUp linear forwards;pointer-events:none;
+
+/* FINAL SECRET MESSAGE */
+
+.final-button {
+  display:block;
+  margin:28px auto 0;
+  padding:15px 25px;
+  border:0;
+  border-radius:50px;
+  background:linear-gradient(100deg,#f48ab2,#d95e91);
+  color:white;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 8px 20px #d95e9140;
+  transition:transform .2s;
 }
-@keyframes floatUp{
-  to{transform:translateY(-115vh) rotate(25deg);opacity:0}
+
+.final-button:hover {
+  transform:scale(1.05);
 }
-@keyframes appear{
-  from{opacity:0;transform:translateY(12px)}
-  to{opacity:1;transform:translateY(0)}
+
+.final-message {
+  display:none;
+  margin-top:35px;
+  padding:25px 15px;
+  background:#fff0f6;
+  border:1px solid #ffd0e1;
+  border-radius:22px;
+  text-align:center;
 }
-@media(max-width:380px){
-  .gallery{gap:14px 10px}
-  .polaroid{padding:7px 7px 13px}
+
+.final-message.show {
+  display:block;
+  animation:appear .9s ease both;
 }
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{
+
+.final-message h2 {
+  color:#d94f87;
+  text-align:center;
+}
+
+.final-message p {
+  font-size:18px;
+  line-height:1.9;
+  color:#75445a;
+}
+
+.final-decoration {
+  font-size:35px;
+}
+
+.music {
+  margin-top:22px;
+}
+
+.music button {
+  border:1px solid #f5b5ce;
+  background:#fff8fb;
+  color:#a94d75;
+  border-radius:999px;
+  padding:10px 16px;
+  cursor:pointer;
+  font:13px Arial,sans-serif;
+}
+
+.tiny {
+  font:11px Arial,sans-serif;
+  color:#b77b94;
+  margin-top:10px;
+}
+
+footer {
+  margin-top:28px;
+  color:#b77b94;
+  font:12px Arial,sans-serif;
+}
+
+.heart {
+  position:fixed;
+  bottom:-30px;
+  z-index:0;
+  animation:floatUp linear forwards;
+  pointer-events:none;
+}
+
+@keyframes floatUp {
+  to {
+    transform:translateY(-115vh) rotate(25deg);
+    opacity:0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity:0;
+    transform:translateY(12px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:380px) {
+  .gallery { gap:12px 9px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
     animation-duration:.01ms!important;
     transition-duration:.01ms!important;
   }
@@ -160,55 +330,86 @@ footer{margin-top:28px;color:#b77b94;font:12px Arial,sans-serif}
 </head>
 
 <body>
+
 <main class="wrap">
 
 <div class="bow">🎀</div>
-<div class="eyebrow">a little something made with love</div>
-<h1>For Dosy ♡</h1>
-<p class="subtitle">Hi, my cutie pie. I made a tiny corner of the internet just for you.</p>
 
-<section class="card" aria-label="A letter for Dosy">
+<div class="eyebrow">a little something made with love</div>
+
+<h1>For Dosy ♡</h1>
+
+<p class="subtitle">
+Hi, my cutie pie. I made a tiny corner of the internet just for you.
+</p>
+
+<section class="card">
+
 <div class="eyebrow">open your little surprise</div>
 
-<button class="envelope-button" id="openLetter" aria-label="Open the love letter">
+<button class="envelope-button" id="openLetter">
 <span class="envelope">💌</span>
 </button>
 
-<div class="hint" id="hint">Tap the envelope, sweetheart</div>
+<div class="hint" id="hint">
+Tap the envelope, sweetheart
+</div>
 
 <article class="letter" id="letter">
 
 <h2>To my Cutie Pie &lt;3</h2>
+
 <p>My dearest Dosy,</p>
 
-<p>I wish I could put all the love I have for you into words, but somehow even a thousand pages wouldn't be enough. So I made this little place on the internet just for you — a tiny reminder that somewhere in this big world, there's someone who feels incredibly lucky to have you.</p>
+<p>
+I wish I could put all the love I have for you into words, but somehow even a thousand pages wouldn't be enough. So I made this little place on the internet just for you — a tiny reminder that somewhere in this big world, there's someone who feels incredibly lucky to have you.
+</p>
 
-<p><strong>You're my favourite person in the entire universe.</strong> You make my days brighter without even trying. Your smile, your laugh, your little habits, and all the things that make you <em>you</em> are some of my favourite things in the world.</p>
+<p>
+<strong>You're my favourite person in the entire universe.</strong>
+You make my days brighter without even trying. Your smile, your laugh, your little habits, and all the things that make you you are some of my favourite things in the world.
+</p>
 
-<p>Whenever you have a difficult day, I hope you remember this: you don't have to be perfect, you don't have to pretend to be happy, and you never have to face everything alone. I'll always want to listen, cheer you on, and remind you how amazing you are.</p>
+<p>
+Whenever you have a difficult day, I hope you remember this: you don't have to be perfect, you don't have to pretend to be happy, and you never have to face everything alone. I'll always want to listen, cheer you on, and remind you how amazing you are.
+</p>
 
 <h2>Little things I adore about you 🌷</h2>
+
 <p>♡ The way you make me smile just by being there.</p>
 <p>♡ Your laugh — I hope I get to hear it a million more times.</p>
 <p>♡ The little things you do that you probably don't even notice.</p>
 <p>♡ The way you make an ordinary day feel special.</p>
 
 <h2>A tiny promise 💗</h2>
-<p>I can't promise that every day will be perfect, but I can promise to keep caring, keep trying, and keep choosing you. I want to celebrate your happy moments, support you through the hard ones, and make lots of beautiful memories together.</p>
 
-<p>So whenever you see this page, imagine me giving you the biggest, warmest hug. Take a breath, smile a little, and remember that you are precious to me — today, tomorrow, and every day after that.</p>
+<p>
+I can't promise that every day will be perfect, but I can promise to keep caring, keep trying, and keep choosing you. I want to celebrate your happy moments, support you through the hard ones, and make lots of beautiful memories together.
+</p>
 
-<p class="signature">All my love, hugs & kisses,<br>your favourite person ♡</p>
+<p>
+So whenever you see this page, imagine me giving you the biggest, warmest hug. Take a breath, smile a little, and remember that you are precious to me — today, tomorrow, and every day after that.
+</p>
 
-<button class="surprise" id="surpriseButton">One more little surprise ✨</button>
+<p class="signature">
+All my love, hugs & kisses,<br>
+your favourite person ♡
+</p>
+
+<button class="surprise" id="surpriseButton">
+One more little surprise ✨
+</button>
 
 <div class="hidden-message" id="hiddenMessage">
 If I could put the whole universe in a hug, I'd give it to you. I love you, Dosy. 💗🌷
 </div>
 
 <!-- OUR MEMORIES -->
+
 <section class="memories">
+
 <h2>Our Little Memories ♡</h2>
+
 <p class="memory-intro">
 Every picture holds a little piece of my heart.<br>
 And every moment with you is worth keeping. 🥹
@@ -244,107 +445,199 @@ And every moment with you is worth keeping. 🥹
 </div>
 
 <p class="memory-note">
-<p class="memory-note">
-  And this is only the beginning... ♡
+And this is only the beginning... ♡
 </p>
 
-<div style="
-  margin-top:35px;
-  padding:25px 15px;
-  background:#fff0f6;
-  border:1px solid #ffd0e1;
-  border-radius:22px;
-  text-align:center;
-">
-  <div style="font-size:40px;">💗</div>
+<!-- SECRET BUTTON -->
 
-  <h2 style="color:#d94f87;">
-    Before You Go...
-  </h2>
+<button class="final-button" id="finalButton">
+One last thing for you... 💌
+</button>
 
-  <p style="font-size:18px;line-height:1.9;">
-    If I could choose one person to meet
-    in every lifetime, it would always be you.
-    <br><br>
-    Thank you for being my favourite
-    notification, my happiest thought,
-    and my sweetest memory.
-    <br><br>
-    I hope we make a million more memories
-    together.
-    <br><br>
-    <strong>I love you, my Cutie Pie. ♡</strong>
-  </p>
+<!-- HIDDEN FINAL MESSAGE -->
 
-  <div style="font-size:30px;">🎀 🌷 💞</div>
+<div class="final-message" id="finalMessage">
+
+<div class="final-decoration">💗</div>
+
+<h2>Before You Go...</h2>
+
+<p>
+If I could choose one person to meet
+in every lifetime, it would always be you.
+<br><br>
+Thank you for being my favourite
+notification, my happiest thought,
+and my sweetest memory.
+<br><br>
+I hope we make a million more memories
+together.
+<br><br>
+<strong>I love you, my Cutie Pie. ♡</strong>
+</p>
+
+<div class="final-decoration">🎀 🌷 💞</div>
+
 </div>
-</p>
+
 </section>
 
 </article>
 
 <div class="music">
-<button id="musicButton">♫ Play our soft music</button>
-<div class="tiny">Add your audio file named music.mp3 beside this page.</div>
-<audio id="song" src="music.mp3" loop preload="none"></audio>
+
+<button id="musicButton">
+♫ Play our soft music
+</button>
+
+<div class="tiny">
+Add your audio file named music.mp3 beside this page to enable music.
 </div>
+
+<audio id="song" src="music.mp3" loop preload="none"></audio>
+
+</div>
+
 </section>
 
-<footer>made with a whole lot of love · just for Dosy ♡</footer>
+<footer>
+made with a whole lot of love · just for Dosy ♡
+</footer>
+
 </main>
 
 <script>
-const openButton=document.getElementById('openLetter');
-const letter=document.getElementById('letter');
-const hint=document.getElementById('hint');
-const surpriseButton=document.getElementById('surpriseButton');
-const hiddenMessage=document.getElementById('hiddenMessage');
-const musicButton=document.getElementById('musicButton');
-const song=document.getElementById('song');
 
-openButton.addEventListener('click',()=>{
+const openButton = document.getElementById('openLetter');
+const letter = document.getElementById('letter');
+const hint = document.getElementById('hint');
+
+const surpriseButton = document.getElementById('surpriseButton');
+const hiddenMessage = document.getElementById('hiddenMessage');
+
+const musicButton = document.getElementById('musicButton');
+const song = document.getElementById('song');
+
+const finalButton = document.getElementById('finalButton');
+const finalMessage = document.getElementById('finalMessage');
+
+// OPEN THE LETTER
+
+openButton.addEventListener('click', () => {
+
   letter.classList.add('show');
-  hint.textContent='A little note, from my heart to yours ♡';
-  openButton.querySelector('.envelope').textContent='💗';
+
+  hint.textContent =
+    'A little note, from my heart to yours ♡';
+
+  openButton.querySelector('.envelope').textContent = '💗';
+
   openButton.setAttribute('aria-expanded','true');
+
 });
 
-surpriseButton.addEventListener('click',()=>{
+// FIRST SURPRISE
+
+surpriseButton.addEventListener('click', () => {
+
   hiddenMessage.classList.toggle('show');
-  surpriseButton.textContent=hiddenMessage.classList.contains('show')
-    ?'You are so loved 💞':'One more little surprise ✨';
+
+  surpriseButton.textContent =
+    hiddenMessage.classList.contains('show')
+    ? 'You are so loved 💞'
+    : 'One more little surprise ✨';
+
   burstHearts(16);
+
 });
 
-musicButton.addEventListener('click',async()=>{
-  if(song.paused){
-    try{
+// MUSIC
+
+musicButton.addEventListener('click', async () => {
+
+  if (song.paused) {
+
+    try {
+
       await song.play();
-      musicButton.textContent='Ⅱ Pause the music';
-    }catch(error){
-      musicButton.textContent='Add music.mp3 to play ♡';
+
+      musicButton.textContent = 'Ⅱ Pause the music';
+
+    } catch (error) {
+
+      musicButton.textContent = 'Add music.mp3 to play ♡';
+
     }
-  }else{
+
+  } else {
+
     song.pause();
-    musicButton.textContent='♫ Play our soft music';
+
+    musicButton.textContent = '♫ Play our soft music';
+
   }
+
 });
 
-function burstHearts(count=5){
-  const symbols=['♡','♥','💗','💕','✧'];
-  for(let i=0;i<count;i++){
-    const heart=document.createElement('span');
-    heart.className='heart';
-    heart.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-    heart.style.left=Math.random()*100+'vw';
-    heart.style.fontSize=(14+Math.random()*20)+'px';
-    heart.style.animationDuration=(5+Math.random()*5)+'s';
+// FINAL SECRET MESSAGE
+
+finalButton.addEventListener('click', () => {
+
+  finalMessage.classList.add('show');
+
+  finalButton.textContent = 'You are so loved 💗';
+
+  finalButton.disabled = true;
+
+  burstHearts(25);
+
+  setTimeout(() => {
+
+    finalMessage.scrollIntoView({
+      behavior:'smooth',
+      block:'center'
+    });
+
+  },150);
+
+});
+
+// FLOATING HEARTS
+
+function burstHearts(count = 5) {
+
+  const symbols = ['♡','♥','💗','💕','✧'];
+
+  for (let i = 0; i < count; i++) {
+
+    const heart = document.createElement('span');
+
+    heart.className = 'heart';
+
+    heart.textContent =
+      symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.fontSize =
+      (14 + Math.random() * 20) + 'px';
+
+    heart.style.animationDuration =
+      (5 + Math.random() * 5) + 's';
+
     document.body.appendChild(heart);
-    setTimeout(()=>heart.remove(),10500);
+
+    setTimeout(() => heart.remove(),10500);
+
   }
+
 }
-setInterval(()=>burstHearts(1),1500);
+
+setInterval(() => burstHearts(1),1500);
+
 burstHearts(8);
+
 </script>
+
 </body>
 </html>
