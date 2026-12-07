@@ -1,169 +1,315 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffe4ef">
-  <title>For Dosy ♡</title>
-  <style>
-    :root {
-      --pink: #ff8fb8;
-      --deep: #d94f87;
-      --cream: #fff9fc;
-      --ink: #75445a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; overflow-x: hidden;
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--ink);
-      background: radial-gradient(circle at 15% 15%, #fff 0 2px, transparent 3px),
-                  linear-gradient(145deg, #fff7fb, #ffe2ed 52%, #fff0f6);
-      background-size: 34px 34px, auto;
-    }
-    .sparkle { position: fixed; pointer-events: none; opacity: .55; z-index: 0; }
-    .wrap { position: relative; z-index: 1; width: min(92%, 760px); margin: auto; padding: 48px 0 60px; text-align: center; }
-    .eyebrow { color: #c86b91; letter-spacing: .18em; text-transform: uppercase; font: 700 11px Arial, sans-serif; }
-    h1 { color: var(--deep); font-size: clamp(2.7rem, 10vw, 5rem); margin: 12px 0 8px; font-weight: 500; }
-    .subtitle { font-size: 1.15rem; margin: 0 auto 28px; line-height: 1.7; max-width: 520px; }
-    .bow { font-size: 2.4rem; }
-    .card {
-      background: rgba(255,255,255,.78); border: 1px solid #ffd0e1;
-      border-radius: 28px; padding: clamp(22px, 5vw, 42px);
-      box-shadow: 0 18px 55px rgba(198, 91, 135, .13);
-      backdrop-filter: blur(8px);
-    }
-    .envelope-button {
-      border: 0; background: transparent; cursor: pointer; color: inherit;
-      display: block; margin: 10px auto 8px; padding: 10px;
-      transition: transform .25s ease;
-    }
-    .envelope-button:hover { transform: translateY(-5px) rotate(-2deg); }
-    .envelope { font-size: clamp(5rem, 18vw, 8rem); filter: drop-shadow(0 8px 8px #e99ab844); }
-    .hint { font: 13px Arial, sans-serif; color: #b66a8a; }
-    .letter { display: none; text-align: left; margin-top: 26px; animation: appear .7s ease both; }
-    .letter.show { display: block; }
-    .letter h2 { text-align: center; color: var(--deep); font-size: clamp(1.65rem, 5vw, 2rem); font-weight: 500; margin: 30px 0 16px; }
-    .letter p { font-size: clamp(1.18rem, 3.8vw, 1.32rem); line-height: 2.05; }
-    .signature { text-align: right; color: var(--deep); font-style: italic; font-size: 1.3rem; }
-    .surprise {
-      margin: 20px auto 0; padding: 14px 24px; border: 0; border-radius: 999px;
-      color: white; background: linear-gradient(100deg, #f48ab2, #d95e91);
-      box-shadow: 0 8px 20px #d95e9140; font: 700 14px Arial, sans-serif;
-      cursor: pointer; transition: transform .2s;
-    }
-    .surprise:hover { transform: scale(1.04); }
-    .hidden-message { display: none; margin: 20px auto 0; color: #c34e80; font-size: 1.3rem; line-height: 1.7; }
-    .hidden-message.show { display: block; animation: appear .6s ease both; }
-    .music { margin-top: 22px; }
-    .music button {
-      border: 1px solid #f5b5ce; background: #fff8fb; color: #a94d75;
-      border-radius: 999px; padding: 10px 16px; cursor: pointer; font: 13px Arial, sans-serif;
-    }
-    .tiny { font: 11px Arial, sans-serif; color: #b77b94; margin-top: 10px; }
-    footer { margin-top: 28px; color: #b77b94; font: 12px Arial, sans-serif; }
-    .heart { position: fixed; bottom: -30px; z-index: 0; animation: floatUp linear forwards; pointer-events: none; }
-    @keyframes floatUp { to { transform: translateY(-115vh) rotate(25deg); opacity: 0; } }
-    @keyframes appear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe4ef">
+<title>For Dosy ♡</title>
+
+<style>
+:root {
+  --pink:#ff8fb8;
+  --deep:#d94f87;
+  --cream:#fff9fc;
+  --ink:#75445a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;overflow-x:hidden;
+  font-family:Georgia,"Times New Roman",serif;
+  color:var(--ink);
+  background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),
+  linear-gradient(145deg,#fff7fb,#ffe2ed 52%,#fff0f6);
+  background-size:34px 34px,auto;
+}
+.wrap{
+  position:relative;z-index:1;width:min(92%,760px);
+  margin:auto;padding:48px 0 60px;text-align:center;
+}
+.eyebrow{
+  color:#c86b91;letter-spacing:.18em;text-transform:uppercase;
+  font:700 11px Arial,sans-serif;
+}
+h1{color:var(--deep);font-size:clamp(2.7rem,10vw,5rem);margin:12px 0 8px;font-weight:500}
+.subtitle{font-size:1.15rem;margin:0 auto 28px;line-height:1.7;max-width:520px}
+.bow{font-size:2.4rem}
+.card{
+  background:rgba(255,255,255,.78);border:1px solid #ffd0e1;
+  border-radius:28px;padding:clamp(22px,5vw,42px);
+  box-shadow:0 18px 55px rgba(198,91,135,.13);
+  backdrop-filter:blur(8px);
+}
+.envelope-button{
+  border:0;background:transparent;cursor:pointer;color:inherit;
+  display:block;margin:10px auto 8px;padding:10px;
+  transition:transform .25s ease;
+}
+.envelope-button:hover{transform:translateY(-5px) rotate(-2deg)}
+.envelope{font-size:clamp(5rem,18vw,8rem);filter:drop-shadow(0 8px 8px #e99ab844)}
+.hint{font:13px Arial,sans-serif;color:#b66a8a}
+.letter{display:none;text-align:left;margin-top:26px;animation:appear .7s ease both}
+.letter.show{display:block}
+.letter h2{text-align:center;color:var(--deep);font-size:clamp(1.65rem,5vw,2rem);font-weight:500;margin:30px 0 16px}
+.letter p{font-size:clamp(1.18rem,3.8vw,1.32rem);line-height:2.05}
+.signature{text-align:right;color:var(--deep);font-style:italic;font-size:1.3rem}
+.surprise{
+  display:block;margin:20px auto 0;padding:14px 24px;
+  border:0;border-radius:999px;color:white;
+  background:linear-gradient(100deg,#f48ab2,#d95e91);
+  box-shadow:0 8px 20px #d95e9140;font:700 14px Arial,sans-serif;
+  cursor:pointer;transition:transform .2s;
+}
+.surprise:hover{transform:scale(1.04)}
+.hidden-message{
+  display:none;margin:20px auto 0;color:#c34e80;
+  font-size:1.3rem;line-height:1.7;text-align:center;
+}
+.hidden-message.show{display:block;animation:appear .6s ease both}
+.music{margin-top:22px;text-align:center}
+.music button{
+  border:1px solid #f5b5ce;background:#fff8fb;color:#a94d75;
+  border-radius:999px;padding:10px 16px;cursor:pointer;font:13px Arial,sans-serif;
+}
+.tiny{font:11px Arial,sans-serif;color:#b77b94;margin-top:10px}
+
+/* MEMORY GALLERY */
+.memories{
+  margin-top:55px;
+  padding:25px 12px;
+  background:rgba(255,244,249,.75);
+  border:1px solid #ffd0e1;
+  border-radius:25px;
+  text-align:center;
+}
+.memories h2{
+  color:var(--deep);
+  font-size:clamp(1.7rem,6vw,2.3rem);
+  font-weight:500;
+  margin:5px 0 10px;
+}
+.memory-intro{
+  color:#a96a83;
+  font-size:1rem;
+  line-height:1.7;
+  margin:0 auto 25px;
+}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px 14px;
+  align-items:start;
+}
+.polaroid{
+  background:white;
+  padding:9px 9px 17px;
+  border-radius:5px;
+  box-shadow:0 7px 18px #bd759333;
+  transform:rotate(-2deg);
+  transition:transform .3s,box-shadow .3s;
+}
+.polaroid:nth-child(even){transform:rotate(2deg)}
+.polaroid:hover{
+  transform:rotate(0deg) scale(1.04);
+  box-shadow:0 12px 25px #bd759355;
+}
+.polaroid img{
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  display:block;
+  border-radius:3px;
+  background:#ffe4ef;
+}
+.polaroid p{
+  font-size:clamp(.85rem,3vw,1rem);
+  color:#b9577e;
+  margin:12px 2px 0;
+  line-height:1.5;
+  text-align:center;
+}
+.memory-note{
+  text-align:center;
+  color:#c56b91;
+  font-size:1.05rem;
+  margin:27px 0 5px;
+}
+footer{margin-top:28px;color:#b77b94;font:12px Arial,sans-serif}
+.heart{
+  position:fixed;bottom:-30px;z-index:0;
+  animation:floatUp linear forwards;pointer-events:none;
+}
+@keyframes floatUp{
+  to{transform:translateY(-115vh) rotate(25deg);opacity:0}
+}
+@keyframes appear{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:380px){
+  .gallery{gap:14px 10px}
+  .polaroid{padding:7px 7px 13px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
 </head>
+
 <body>
-  <main class="wrap">
-    <div class="bow" aria-hidden="true">🎀</div>
-    <div class="eyebrow">a little something made with love</div>
-    <h1>For Dosy ♡</h1>
-    <p class="subtitle">Hi, my cutie pie. I made a tiny corner of the internet just for you.</p>
+<main class="wrap">
 
-    <section class="card" aria-label="A letter for Dosy">
-      <div class="eyebrow">open your little surprise</div>
-      <button class="envelope-button" id="openLetter" aria-label="Open the love letter">
-        <span class="envelope" aria-hidden="true">💌</span>
-      </button>
-      <div class="hint" id="hint">Tap the envelope, sweetheart</div>
+<div class="bow">🎀</div>
+<div class="eyebrow">a little something made with love</div>
+<h1>For Dosy ♡</h1>
+<p class="subtitle">Hi, my cutie pie. I made a tiny corner of the internet just for you.</p>
 
-      <article class="letter" id="letter">
-        <h2>To my Cutie Pie &lt;3</h2>
-        <p>My dearest Dosy,</p>
-        <p>I wish I could put all the love I have for you into words, but somehow even a thousand pages wouldn't be enough. So I made this little place on the internet just for you — a tiny reminder that somewhere in this big world, there's someone who feels incredibly lucky to have you.</p>
-        <p><strong>You're my favourite person in the entire universe.</strong> You make my days brighter without even trying. Your smile, your laugh, your little habits, and all the things that make you <em>you</em> are some of my favourite things in the world.</p>
-        <p>Whenever you have a difficult day, I hope you remember this: you don't have to be perfect, you don't have to pretend to be happy, and you never have to face everything alone. I'll always want to listen, cheer you on, and remind you how amazing you are.</p>
+<section class="card" aria-label="A letter for Dosy">
+<div class="eyebrow">open your little surprise</div>
 
-        <h2>Little things I adore about you 🌷</h2>
-        <p>♡ The way you make me smile just by being there.</p>
-        <p>♡ Your laugh — I hope I get to hear it a million more times.</p>
-        <p>♡ The little things you do that you probably don't even notice.</p>
-        <p>♡ The way you make an ordinary day feel special.</p>
+<button class="envelope-button" id="openLetter" aria-label="Open the love letter">
+<span class="envelope">💌</span>
+</button>
 
-        <h2>A tiny promise 💗</h2>
-        <p>I can't promise that every day will be perfect, but I can promise to keep caring, keep trying, and keep choosing you. I want to celebrate your happy moments, support you through the hard ones, and make lots of beautiful memories together.</p>
+<div class="hint" id="hint">Tap the envelope, sweetheart</div>
 
-        <p>So whenever you see this page, imagine me giving you the biggest, warmest hug. Take a breath, smile a little, and remember that you are precious to me — today, tomorrow, and every day after that.</p>
-        <p class="signature">All my love, hugs & kisses,<br>your favourite person ♡</p>
-        <button class="surprise" id="surpriseButton">One more little surprise ✨</button>
-        <div class="hidden-message" id="hiddenMessage">If I could put the whole universe in a hug, I'd give it to you. I love you, Dosy. 💗🌷</div>
-      </article>
-      <div class="music">
-        <button id="musicButton">♫ Play our soft music</button>
-        <div class="tiny">Add your own audio file named <b>music.mp3</b> beside this page to enable music.</div>
-        <audio id="song" src="music.mp3" loop preload="none"></audio>
-      </div>
-    </section>
-    <footer>made with a whole lot of love · just for Dosy ♡</footer>
-  </main>
+<article class="letter" id="letter">
 
-  <script>
-    const openButton = document.getElementById('openLetter');
-    const letter = document.getElementById('letter');
-    const hint = document.getElementById('hint');
-    const surpriseButton = document.getElementById('surpriseButton');
-    const hiddenMessage = document.getElementById('hiddenMessage');
-    const musicButton = document.getElementById('musicButton');
-    const song = document.getElementById('song');
+<h2>To my Cutie Pie &lt;3</h2>
+<p>My dearest Dosy,</p>
 
-    openButton.addEventListener('click', () => {
-      letter.classList.add('show');
-      hint.textContent = 'A little note, from my heart to yours ♡';
-      openButton.querySelector('.envelope').textContent = '💗';
-      openButton.setAttribute('aria-expanded', 'true');
-    });
+<p>I wish I could put all the love I have for you into words, but somehow even a thousand pages wouldn't be enough. So I made this little place on the internet just for you — a tiny reminder that somewhere in this big world, there's someone who feels incredibly lucky to have you.</p>
 
-    surpriseButton.addEventListener('click', () => {
-      hiddenMessage.classList.toggle('show');
-      surpriseButton.textContent = hiddenMessage.classList.contains('show')
-        ? 'You are so loved 💞' : 'One more little surprise ✨';
-      burstHearts(16);
-    });
+<p><strong>You're my favourite person in the entire universe.</strong> You make my days brighter without even trying. Your smile, your laugh, your little habits, and all the things that make you <em>you</em> are some of my favourite things in the world.</p>
 
-    musicButton.addEventListener('click', async () => {
-      if (song.paused) {
-        try {
-          await song.play();
-          musicButton.textContent = 'Ⅱ Pause the music';
-        } catch (error) {
-          musicButton.textContent = 'Add music.mp3 to play ♡';
-        }
-      } else {
-        song.pause();
-        musicButton.textContent = '♫ Play our soft music';
-      }
-    });
+<p>Whenever you have a difficult day, I hope you remember this: you don't have to be perfect, you don't have to pretend to be happy, and you never have to face everything alone. I'll always want to listen, cheer you on, and remind you how amazing you are.</p>
 
-    function burstHearts(count = 5) {
-      const symbols = ['♡', '♥', '💗', '💕', '✧'];
-      for (let i = 0; i < count; i++) {
-        const heart = document.createElement('span');
-        heart.className = 'heart';
-        heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-        heart.style.left = Math.random() * 100 + 'vw';
-        heart.style.fontSize = (14 + Math.random() * 20) + 'px';
-        heart.style.animationDuration = (5 + Math.random() * 5) + 's';
-        document.body.appendChild(heart);
-        setTimeout(() => heart.remove(), 10500);
-      }
+<h2>Little things I adore about you 🌷</h2>
+<p>♡ The way you make me smile just by being there.</p>
+<p>♡ Your laugh — I hope I get to hear it a million more times.</p>
+<p>♡ The little things you do that you probably don't even notice.</p>
+<p>♡ The way you make an ordinary day feel special.</p>
+
+<h2>A tiny promise 💗</h2>
+<p>I can't promise that every day will be perfect, but I can promise to keep caring, keep trying, and keep choosing you. I want to celebrate your happy moments, support you through the hard ones, and make lots of beautiful memories together.</p>
+
+<p>So whenever you see this page, imagine me giving you the biggest, warmest hug. Take a breath, smile a little, and remember that you are precious to me — today, tomorrow, and every day after that.</p>
+
+<p class="signature">All my love, hugs & kisses,<br>your favourite person ♡</p>
+
+<button class="surprise" id="surpriseButton">One more little surprise ✨</button>
+
+<div class="hidden-message" id="hiddenMessage">
+If I could put the whole universe in a hug, I'd give it to you. I love you, Dosy. 💗🌷
+</div>
+
+<!-- OUR MEMORIES -->
+<section class="memories">
+<h2>Our Little Memories ♡</h2>
+<p class="memory-intro">
+Every picture holds a little piece of my heart.<br>
+And every moment with you is worth keeping. 🥹
+</p>
+
+<div class="gallery">
+
+<div class="polaroid">
+<img src="memories/memory1.jpg" alt="Our first memory">
+<p>One of my favourite moments ♡</p>
+</div>
+
+<div class="polaroid">
+<img src="memories/memory2.jpg" alt="A special memory">
+<p>A moment I'll always treasure 💗</p>
+</div>
+
+<div class="polaroid">
+<img src="memories/memory3.jpg" alt="A happy memory">
+<p>You make everything better 🌷</p>
+</div>
+
+<div class="polaroid">
+<img src="memories/memory4.jpg" alt="Another special memory">
+<p>Wish I could relive this ✨</p>
+</div>
+
+<div class="polaroid">
+<img src="memories/memory5.jpg" alt="Our precious memory">
+<p>Here's to many more memories 💞</p>
+</div>
+
+</div>
+
+<p class="memory-note">And this is only the beginning... ♡</p>
+</section>
+
+</article>
+
+<div class="music">
+<button id="musicButton">♫ Play our soft music</button>
+<div class="tiny">Add your audio file named music.mp3 beside this page.</div>
+<audio id="song" src="music.mp3" loop preload="none"></audio>
+</div>
+</section>
+
+<footer>made with a whole lot of love · just for Dosy ♡</footer>
+</main>
+
+<script>
+const openButton=document.getElementById('openLetter');
+const letter=document.getElementById('letter');
+const hint=document.getElementById('hint');
+const surpriseButton=document.getElementById('surpriseButton');
+const hiddenMessage=document.getElementById('hiddenMessage');
+const musicButton=document.getElementById('musicButton');
+const song=document.getElementById('song');
+
+openButton.addEventListener('click',()=>{
+  letter.classList.add('show');
+  hint.textContent='A little note, from my heart to yours ♡';
+  openButton.querySelector('.envelope').textContent='💗';
+  openButton.setAttribute('aria-expanded','true');
+});
+
+surpriseButton.addEventListener('click',()=>{
+  hiddenMessage.classList.toggle('show');
+  surpriseButton.textContent=hiddenMessage.classList.contains('show')
+    ?'You are so loved 💞':'One more little surprise ✨';
+  burstHearts(16);
+});
+
+musicButton.addEventListener('click',async()=>{
+  if(song.paused){
+    try{
+      await song.play();
+      musicButton.textContent='Ⅱ Pause the music';
+    }catch(error){
+      musicButton.textContent='Add music.mp3 to play ♡';
     }
-    setInterval(() => burstHearts(1), 1500);
-    burstHearts(8);
-  </script>
+  }else{
+    song.pause();
+    musicButton.textContent='♫ Play our soft music';
+  }
+});
+
+function burstHearts(count=5){
+  const symbols=['♡','♥','💗','💕','✧'];
+  for(let i=0;i<count;i++){
+    const heart=document.createElement('span');
+    heart.className='heart';
+    heart.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.fontSize=(14+Math.random()*20)+'px';
+    heart.style.animationDuration=(5+Math.random()*5)+'s';
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),10500);
+  }
+}
+setInterval(()=>burstHearts(1),1500);
+burstHearts(8);
+</script>
 </body>
 </html>
